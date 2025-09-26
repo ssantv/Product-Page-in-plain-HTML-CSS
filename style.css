@@ -1,20 +1,88 @@
-/* RESETS
-    Here you put styles that modify the original behavior CSS/HTML had,
-    for example: list elements come with a little circle that nobody uses anymore.
- */
-ul{margin: 0; padding:0;}
-ul li{list-style: none;}
+body{
+    width: 920px;
+    margin: 0 auto;
+    font-family: "Quicksand", sans-serif;
+}
 
-/* 
-    BEHAVIORAL STYLES
-    for example: .horizontal, .container, .p-1 (for padding one)
-*/
-.p-1{ padding: 10px; }
+header {
+    width:100%;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+}
 
+#trade-mark{
+    font-size:8px;
+    font-weight: 200;
+}
+#menu {
+    font-style: bold;
+    color:rgb(53, 53, 53);
+}
 
+nav {
+    font-style: bold;
+    color:darkgray;
+}
 
+#article {
+    font-weight: bold;
+    font-size: 20px;
+    margin: 30px 0 30px 0;
+}
+button {
+    height: 40px;
+    color:white;
+    background-color: rgb(59, 59, 59);
+    padding: 0 40px 0 40px;
+    border: 0;
+}
+h2 {
+    font-weight: 200;
+}
+main{
+    display: flex;
+    justify-content: space-between;
+}
 
-/* 
-    SPECIFIC TO YOUR WEBSITE 
-    The more senior you become the less you have specific styles
-*/
+#left-side{
+    width: 48%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto auto;
+    gap: 10px;
+}
+
+#right-side{
+    width: 48%;
+}
+#big-img{
+    grid-column: 1 / 4;
+    height: 250px;    
+    background-image: url("./assets/product2.jpeg");
+    background-size: 110%;
+    background-position: top;
+
+}
+
+.small-img{
+    aspect-ratio: 1 / 1;
+    background-size: cover;
+    background-position: center;
+}
+
+#small-1{
+    background-image: url("./assets/product3.jpeg");
+}
+
+#small-2{
+    background-image: url("./assets/product2.jpeg");
+}
+
+#small-3{
+    background-image: url("./assets/product1.jpeg");
+}
+
+p {
+    font-size: 14px;
+}
